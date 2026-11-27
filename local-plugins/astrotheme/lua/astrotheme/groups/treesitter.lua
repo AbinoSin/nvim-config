@@ -1,16 +1,15 @@
 ---@type AstroThemeCallback
-
-local sViolet = "#8994eF"
-local sCommentDoc = "#898C96"
-local sMoss = "#6a9955"
-local sModule = "#dce0e5"
-
 local function callback(c, opts)
   return {
     -- identifiers
     ["@variable"] = "Identifier",
-    ["@variable.builtin"] = { fg = c.syntax.cyan, italic = true },
-    ["@variable.parameter"] = { fg = c.syntax.orange },
+    ["@variable.builtin"] = {
+      fg = opts.simple_syntax_colors and c.syntax.text or c.syntax.cyan,
+      bold = opts.simple_syntax_colors,
+    },
+    ["@variable.parameter"] = {
+      fg = opts.simple_syntax_colors and c.syntax.text or c.syntax.orange,
+    },
     ["@variable.parameter.builtin"] = "@variable.parameter",
     ["@variable.member"] = "@property",
 
@@ -18,8 +17,8 @@ local function callback(c, opts)
     ["@constant.builtin"] = "@constant",
     ["@constant.macro"] = "@constant",
 
-    ["@module"] = { fg = sModule },
-    ["@module.builtin"] = "@module",
+    ["@module"] = "Keyword",
+    ["@module.builtin"] = { fg = c.syntax.yellow },
     ["@label"] = "Label",
 
     -- literals
@@ -35,24 +34,24 @@ local function callback(c, opts)
     ["@character"] = "Character",
     ["@character.special"] = "SpecialChar",
 
-    ["@number"] = { fg = sViolet },
-    ["@boolean"] = "@number",
-    ["@number.float"] = "@number",
+    ["@boolean"] = "Boolean",
+    ["@number"] = "Number",
+    ["@number.float"] = "Float",
 
     -- types
-    ["@type"] = { fg = c.syntax.cyan },
-    ["@type.builtin"] = "@type",
+    ["@type"] = "Type",
+    ["@type.builtin"] = { fg = c.syntax.yellow },
     ["@type.definition"] = "@type",
 
-    ["@attribute"] = { fg = c.syntax.blue },
+    ["@attribute"] = { fg = c.syntax.yellow },
     ["@attribute.builtin"] = "@attribute",
-    ["@property"] = { fg = c.syntax.red },
+    ["@property"] = { fg = opts.simple_syntax_colors and c.syntax.text or c.syntax.red },
 
     -- function
     ["@function"] = "Function",
-    ["@function.builtin"] = "@function",
+    ["@function.builtin"] = { fg = opts.simple_syntax_colors and c.syntax.blue or c.syntax.cyan },
     ["@function.call"] = "@function",
-    ["@function.macro"] = { fg = sMoss },
+    ["@function.macro"] = { fg = c.syntax.yellow },
 
     ["@function.method"] = "@function",
     ["@function.method.call"] = "@function.method",

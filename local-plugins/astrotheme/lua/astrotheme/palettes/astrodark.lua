@@ -12,16 +12,16 @@ local c = {
 --------------------------------
 --- Syntax
 --------------------------------
-c.syntax.red = "#FF838B"
-c.syntax.orange = "#F5983A"
-c.syntax.yellow = "#DFAB25"
-c.syntax.green = "#87C05F"
-c.syntax.cyan = "#4AC2B8"
-c.syntax.blue = "#5EB7FF"
-c.syntax.purple = "#DD97F1"
-c.syntax.text = "#ADB0BB"
-c.syntax.comment = "#696C76"
-c.syntax.mute = "#595C66"
+c.syntax.red = "#e06c75"
+c.syntax.orange = "#d19a66"
+c.syntax.yellow = "#e5c07b"
+c.syntax.green = "#98c379"
+c.syntax.cyan = "#56b6c2"
+c.syntax.blue = "#61afef"
+c.syntax.purple = "#c678dd"
+c.syntax.text = "#abb2bf"
+c.syntax.comment = "#5d636f"
+c.syntax.mute = "#3e4451"
 
 --------------------------------
 --- UI
@@ -36,12 +36,36 @@ c.ui.purple = "#CC83E3"
 
 c.ui.accent = "#50A4E9"
 
-c.ui.tabline = "#111317"
+-- c.ui.tabline = "#111317"
+-- c.ui.winbar = "#797D87"
+-- c.ui.tool = "#16181D"
+-- c.ui.base = "#1A1D23"
+-- c.ui.inactive_base = "#16181D"
+-- c.ui.statusline = "#111317"
+-- c.ui.split = "#111317"
+-- c.ui.float = "#14161B"
+-- c.ui.title = c.ui.accent
+-- c.ui.border = "#3A3E47"
+-- c.ui.current_line = "#1E222A"
+-- c.ui.scrollbar = c.ui.accent
+-- c.ui.selection = "#26343F"
+-- -- TODO: combine menu_selection and selection
+-- c.ui.menu_selection = c.ui.selection
+-- c.ui.highlight = "#23272F"
+-- c.ui.none_text = "#3A3E47"
+-- c.ui.text = "#9B9FA9"
+-- c.ui.text_active = "#ADB0BB"
+-- c.ui.text_inactive = "#494D56"
+-- c.ui.text_match = "#E0E0Ee"
+--
+-- c.ui.prompt = "#21242A"
+
+c.ui.tabline = "#252931" --a
 c.ui.winbar = "#797D87"
-c.ui.tool = "#16181D"
-c.ui.base = "#1A1D23"
-c.ui.inactive_base = "#16181D"
-c.ui.statusline = "#111317"
+c.ui.tool = "#1b1f27" --a
+c.ui.base = "#1e222a" --a
+c.ui.inactive_base = "#1b1f27" --a
+c.ui.statusline = "#252931" --a
 c.ui.split = "#111317"
 c.ui.float = "#14161B"
 c.ui.title = c.ui.accent
