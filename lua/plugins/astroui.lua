@@ -8,23 +8,6 @@
 ------------------
 -- UI GIT (LSP) --
 ------------------
--- -- shades
--- local sComment = "#696C76"
--- local sCommentDoc = "#898C96" -- extra
--- local sText = "#ADB0BB"
--- local sModule = "#CDD0DB" -- extra
--- local sRed = "#D16969"
--- local sPink = "#C586C0"
--- local sBlue = "#569CD6"
--- local sCyan = "#4EC9B0"
--- local sGreen = "#87C05F"
--- local sYellow = "#DCDCAA"
--- local sOrange = "#D7BA7D"
--- -- extra
--- local sBrown = "#CE9178"
--- local sViolet = "#8994EF" -- extra
--- -- local sViolet = "#A882FF" -- extra
-
 -- shades
 local sComment = "#5D636F"
 local sCommentDoc = "#878E98" -- extra
@@ -37,10 +20,8 @@ local sCyan = "#56B6C2"
 local sGreen = "#98C379"
 local sYellow = "#E5C07B"
 local sOrange = "#D19A66"
--- extra
 local sBrown = "#DE8C92"
 local sViolet = "#8994EF" -- extra
--- local sViolet = "#A882FF" -- extra
 
 ---@type LazySpec
 return {
