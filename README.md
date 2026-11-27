@@ -1,7 +1,7 @@
 # REQUIREMENTS
 
 - [AstroNvim](https://docs.astronvim.com/#-requirements)
-- WezTerm
+- Neovide
 
 ## FOOTER
 
