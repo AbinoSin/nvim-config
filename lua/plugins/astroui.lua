@@ -38,9 +38,9 @@ return {
         -- UI GIT (LSP) --
         ------------------
         --
-        GitSignsAdd = { fg = "#27a657" },
-        GitSignsChange = { fg = "#d3b020" },
-        GitSignsDelete = { fg = "#e06c76" },
+        -- GitSignsAdd = { fg = "#27a657" },
+        -- GitSignsChange = { fg = "#d3b020" },
+        -- GitSignsDelete = { fg = "#e06c76" },
         --
         ---------------------------
         -- SEMANTIC TOKENS (LSP) --
