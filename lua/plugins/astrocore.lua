@@ -54,7 +54,7 @@ return {
         scrolloff = 5,
         sidescrolloff = 5,
         clipboard = "",
-        shell = vim.fn.executable "nu" == 1 and "nu" or "zsh",
+        shell = vim.fn.executable "nu" == 1 and "nu" or "bash",
       },
       g = { -- vim.g.<key>
         -- configure global vim variables (vim.g)
