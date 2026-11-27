@@ -1,6 +1,6 @@
 # REQUIREMENTS
 
-- [AstroNvim](https://docs.astronvim.com/#-requirements)
+- Read [AstroNvim](https://docs.astronvim.com/#-requirements) requirements section
 - [Neovide](https://neovide.dev/)
 
 ## FOOTER
