@@ -7,9 +7,10 @@
 ---@type LazySpec
 return {
   "AstroNvim/astrocommunity",
-  -- import/override with your plugins folder
   --
-  -- # 1 -  LANGUAGE PACKS
+  ------------------------
+  -- 1 - LANGUAGE PACKS --
+  ------------------------
   --
   { import = "astrocommunity.pack.markdown" },
   { import = "astrocommunity.pack.bash" },
@@ -31,7 +32,9 @@ return {
   { import = "astrocommunity.pack.toml" },
   { import = "astrocommunity.pack.xml" },
   --
-  -- # 2 - EDITOR FEATURES
+  -------------------------
+  -- 2 - EDITOR FEATURES --
+  -------------------------
   --
   { import = "astrocommunity.motion.flash-nvim" },
   { import = "astrocommunity.diagnostics.trouble-nvim" },
